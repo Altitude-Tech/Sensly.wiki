@@ -1,12 +1,18 @@
 # Sensly HAT Hardware
+## MQ2
+  * LPG, i-butane, propane, methane ,alcohol, Hydrogen, smoke detector
+  * [Datasheet](https://raw.githubusercontent.com/SeeedDocument/Grove-Gas_Sensor-MQ2/master/res/MQ-2.pdf)
+# Dust Sensor  (Versions: Sharp GP2Y10 14 7218|...) 
+  * [doc](https://www.sparkfun.com/datasheets/Sensors   
+/gp2y1010au_e.pdf)
+
 ## I2C
 On I2c interface, 
 * 0x05 is the HAT
-  * 0x01 is MQ2 ([Datasheet](https://raw.githubusercontent.com/SeeedDocument/Grove-Gas_Sensor-MQ2/master/res/MQ-2.pdf))
+  * 0x01 is MQ2
   * 0x02 is MQ7
   * 0x03 is MQ135
-  * 0x04 is the Dust Sensor (Versions: Sharp GP2Y10 14 7218|...) [doc](https://www.sparkfun.com/datasheets/Sensors   
-/gp2y1010au_e.pdf)
+  * 0x04 is the Dust Sensor
     * For the moment always getting bytes [15,255]...
     * When physically disconnected getting bytes [5, 212],[5, 221],[5, 2??]
   * 0x07 is the LED
