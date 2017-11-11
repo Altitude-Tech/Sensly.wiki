@@ -11,6 +11,11 @@
 # Dust Sensor  (Versions: Sharp GP2Y10 14 7218|...) 
   * [doc](https://www.sparkfun.com/datasheets/Sensors   
 /gp2y1010au_e.pdf)
+## BME280
+  *  Temperature/Humidity/Athmospheric pressure sensor
+  * |What|distant to HAT|On HAT|
+|Temp|20.2|31|
+|Hum|37.27|20|
 
 ## I2C
 On I2c interface, 
