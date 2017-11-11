@@ -2,7 +2,7 @@
 ## I2C
 On I2c interface, 
 * 0x05 is the HAT
-  * 0x01 is MQ2
+  * 0x01 is MQ2 ([Datasheet](https://raw.githubusercontent.com/SeeedDocument/Grove-Gas_Sensor-MQ2/master/res/MQ-2.pdf))
   * 0x02 is MQ7
   * 0x03 is MQ135
   * 0x04 is the Dust Sensor (Versions: Sharp GP2Y10 14 7218|...) [doc](https://www.sparkfun.com/datasheets/Sensors   
