@@ -2,7 +2,7 @@
 ## MQ2
   * LPG (Liquefied Petroleum Gas), i-butane, propane, methane ,alcohol, Hydrogen, smoke detector
   * [Datasheet](https://raw.githubusercontent.com/SeeedDocument/Grove-Gas_Sensor-MQ2/master/res/MQ-2.pdf)
-## MQ7
+## MQ7 ![](https://cdn.sparkfun.com//assets/parts/3/0/1/8/09403-01.jpg)
   * Carbon monoxide sensor
   * [Datasheet](https://www.sparkfun.com/datasheets/Sensors/Biometric/MQ-7.pdf)
 ## MQ135
